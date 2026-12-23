@@ -87,7 +87,7 @@
                 category = "content";
                 help = "Scaffold a new blog post markdown file";
                 command = ''
-                  slug="$1"
+                  slug="''${1:-}"
                   if [ -z "$slug" ]; then
                     echo "usage: new-post <slug>"
                     exit 1
